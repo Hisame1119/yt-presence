@@ -25,7 +25,7 @@ YouTube などの再生状況を Discord Rich Presence に表示する Windows �
 | `daemon/main.go` | WebSocket サーバー、セッション選択、Discord Rich Presence 更新 |
 | `daemon/installer/main.go` | デーモンを埋め込み、インストールと自動起動登録を行う Windows インストーラー |
 | `daemon/vendor/` | Go 依存ライブラリ。`rich-go` は Activity Type のローカル変更を含む |
-| `extension.zip` | 拡張機能の ZIP。Amazon Prime Video には未対応のため、利用する場合は `extension/` を読み込む |
+| `extension.zip` | `extension/` と同内容の拡張機能 ZIP。展開したフォルダーを Chrome の「パッケージ化されていない拡張機能を読み込む」で指定 |
 | `yt-presence-installer.exe` | ビルド済みのインストーラー |
 
 ## 開発・ビルド
